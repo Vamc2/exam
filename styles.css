@@ -64,7 +64,7 @@ align-items: center;
 justify-content: center;
 gap: 20px;
 text-align: center;
-    
+padding: 10px;
     
 }
 
@@ -82,12 +82,17 @@ text-align: center;
 
 @media screen and (max-width:870px){
     .background{
-
+        /* height: 100vh; */
+    }
+    .body{
+        height: fit-content;
     }
     .cardcontainer{
         display: flex;
         flex-direction: column;
         justify-content: start;
-        align-items: start;
+        align-items:center;
+        padding-top: 800px;
+        
     }
 }
